@@ -3,9 +3,10 @@
 }
 .main{
     padding: 40px;
-    width: 570px;
+    width: 650px;
     display: flex;
     gap: 30px;
+    flex-wrap: wrap;
 }
 .box1{
     display: grid;
@@ -216,4 +217,16 @@
     grid-column-end: 4;
     grid-row-start: 1;
     grid-row-end: 3;
+}
+.f3{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+.f9{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
 }
