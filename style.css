@@ -156,9 +156,12 @@
 }
 .box10{
     display: grid;
-    grid-template-columns: 30px 30px 30px 30px;
-    grid-template-rows: 30px 30px 30px 30px;
+    grid-template-columns: 20px 20px 20px 20px;
+    grid-template-rows: 20px 20px 20px 20px;
     gap: 5px;
+}
+.box10 div{
+    transform: rotate(45deg);
 }
 .box11{
     display: grid;
@@ -207,4 +210,10 @@
     grid-column-end: 5;
     grid-row-start: 3;
     grid-row-end: 4;
+}
+.n3{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 3;
 }
